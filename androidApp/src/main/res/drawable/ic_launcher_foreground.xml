@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- 1. Sun & Radiant Rays -->
+    <path
+        android:fillColor="#FFB300"
+        android:pathData="M54,26m-10,0a10,10 0 1,1 20,0a10,10 0 1,1 -20,0" />
+
+    <!-- Sun Rays -->
+    <path
+        android:strokeColor="#FFC107"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M54,12L54,17 M70,18L65,22 M76,32L71,32 M38,18L43,22 M32,32L37,32" />
+
+    <!-- 2. Solar Panel Grid -->
+    <path
+        android:fillColor="#1E88E5"
+        android:pathData="M24,52L84,52L92,76L16,76Z" />
+
+    <path
+        android:strokeColor="#BBDEFB"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:pathData="M21,60L87,60 M18,68L90,68 M40,52L35,76 M54,52L54,76 M68,52L73,76" />
+
+    <!-- 3. Smart Inverter Unit -->
+    <path
+        android:fillColor="#0D47A1"
+        android:pathData="M38,76H70V96H38Z" />
+
+    <path
+        android:fillColor="#1565C0"
+        android:pathData="M44,80H64V90H44Z" />
+
+    <!-- LED Green Light -->
+    <path
+        android:fillColor="#00E676"
+        android:pathData="M48,85m-2,0a2,2 0 1,1 4,0a2,2 0 1,1 -4,0" />
+
+    <!-- 4. Energy Lightning Bolt Accent -->
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M55,38L49,50H54L51,62L60,48H55Z" />
+
+</vector>

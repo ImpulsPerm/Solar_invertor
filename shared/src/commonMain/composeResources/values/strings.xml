@@ -1,0 +1,221 @@
+<resources>
+    <!-- System Errors -->
+    <string name="server_error">Ошибка сервера</string>
+    <string name="unknown_error">Неизвестная ошибка</string>
+    <string name="error_autorization">Ошибка авторизации</string>
+    <string name="request_timeout">Превышено время ожидания</string>
+    <string name="no_internet">Нет подключения к интернету</string>
+    <string name="read_error_data">Ошибка чтения данных</string>
+    <string name="write_error_data">Ошибка записи данных</string>
+    <string name="serialization_error">Ошибка обработки данных</string>
+
+    <!-- App & Common -->
+    <string name="app_name">Солнечные инверторы</string>
+    <string name="app_subtitle">Мониторинг и управление СЭС</string>
+    <string name="btn_retry">Повторить</string>
+    <string name="btn_cancel">Отмена</string>
+    <string name="btn_confirm">Подтвердить</string>
+    <string name="btn_save">Сохранить</string>
+    <string name="btn_apply">Применить</string>
+    <string name="btn_next">Далее</string>
+    <string name="btn_delete">Удалить</string>
+    <string name="btn_close">Закрыть</string>
+    <string name="btn_back">Назад</string>
+    <string name="btn_create">Создать</string>
+
+    <!-- Login Screen -->
+    <string name="login_title">Авторизация</string>
+    <string name="login_username_hint">Имя пользователя</string>
+    <string name="login_password_hint">Пароль</string>
+    <string name="login_button">Войти</string>
+
+    <!-- Navigation Tabs -->
+    <string name="tab_home">Дом</string>
+    <string name="tab_device">Устройства</string>
+    <string name="tab_summary">Статистика</string>
+    <string name="tab_menu">Меню</string>
+
+    <!-- Home Screen -->
+    <string name="home_inverter">Инвертор</string>
+    <string name="home_select_inverter">Выберите инвертор</string>
+    <string name="home_add_inverter">Добавить инвертор</string>
+    <string name="home_daily_prod">Дневная выработка</string>
+    <string name="home_total_prod">Общий объем производства</string>
+    <string name="home_power_flow">Поток мощности</string>
+    <string name="home_solar">Солнце</string>
+    <string name="home_grid">Сеть</string>
+    <string name="home_battery">АКБ</string>
+    <string name="home_load">Нагрузка</string>
+    <string name="home_generator">Генератор</string>
+
+    <!-- Summary Screen -->
+    <string name="summary_title">Сводка</string>
+    <string name="summary_period_day">День</string>
+    <string name="summary_period_month">Месяц</string>
+    <string name="summary_period_year">Год</string>
+    <string name="summary_period_total">Всего</string>
+    <string name="summary_solar_energy">Солнечная энергия</string>
+    <string name="summary_generator_power">Мощность генератора</string>
+    <string name="summary_consumption">Потребление энергии</string>
+    <string name="summary_soc">SOC</string>
+    <string name="summary_charging">Мощность зарядки</string>
+    <string name="summary_discharging">Мощность разрядки</string>
+    <string name="summary_flexible_stats">Гибкая статистика</string>
+    <string name="summary_current_cycle">Текущий цикл</string>
+    <string name="summary_flexible_info">Раньше можно посмотреть за 6 месяцев назад</string>
+    <string name="summary_work_stats">Статистика работы</string>
+    <string name="summary_days_in_operation">Дней в работе</string>
+    <string name="summary_days_unit">день</string>
+    <string name="summary_daily_prod">Выработка (день)</string>
+    <string name="summary_daily_cons">Потребление (день)</string>
+    <string name="summary_daily_charge">Заряд АКБ (день)</string>
+    <string name="summary_daily_discharge">Разряд АКБ (день)</string>
+    <!-- Units of Measurement -->
+    <string name="unit_watts">Вт</string>
+    <string name="unit_kilowatts">кВт</string>
+    <string name="unit_megawatts">МВт</string>
+    <string name="unit_kwh">кВт·ч</string>
+    <string name="unit_mwh">МВт·ч</string>
+    <string name="unit_volts">В</string>
+    <string name="unit_amperes">А</string>
+    <string name="unit_ampere_hours">А·ч</string>
+    <string name="unit_hertz">Гц</string>
+    <string name="unit_celsius">°C</string>
+    <string name="unit_percent">%</string>
+    <string name="unit_hours">ч</string>
+    <string name="unit_minutes">мин</string>
+    <string name="unit_seconds">сек</string>
+    <string name="unit_days">дн.</string>
+    <string name="unit_days_full">день</string>
+    <string name="unit_ago">назад</string>
+    <string name="unit_co2_kg">кг</string>
+    <string name="unit_trees">деревьев</string>
+    <string name="summary_co2_reduction">Сокращение выбросов CO₂</string>
+    <string name="summary_trees_equivalent">Эквивалентно посадке деревьев</string>
+    <string name="summary_trees_unit">Деревья</string>
+    <string name="summary_charts_analysis">Графики и анализ</string>
+    <string name="summary_quick_setup">Быстрая настройка</string>
+    <string name="summary_select_params">Выбор параметров</string>
+    <string name="summary_reset_settings">Сбросить настройки</string>
+
+    <!-- Control Screen -->
+    <string name="control_title">Управление инвертором</string>
+    <string name="control_warning_title">Важная информация для владельца СЭС:</string>
+    <string name="control_warning_text">Каждое удаленное изменение токов заряда/разряда или лимитов сети производит физическую перезапись Flash-памяти управляющей платы инвертора. Автоматическое или слишком частое циклическое изменение этих параметров (чаще раза в час) приведет к выгоранию чипа памяти и аннулированию заводской гарантии. Используйте управление только при реальной операционной необходимости.</string>
+    <string name="control_dialog_warning_title">Внимание! Изменение параметров системы</string>
+    <string name="control_dialog_warning_text">Дистанционная запись настроек выполняется напрямую в энергонезависимую память (EEPROM) инвертора. Ресурс чипа памяти физически ограничен.\n\nЧтобы избежать преждевременного износа и выхода оборудования из строя, не изменяйте настройки чаще 1–2 раз в день и не переключайте параметры ради эксперимента.\n\nОтправить команду в инвертор?</string>
+    <string name="control_charge_current">Ток заряда аккумулятора</string>
+    <string name="control_discharge_current">Ток разряда аккумулятора</string>
+    <string name="control_grid_sell">Максимальная мощность продажи в сеть</string>
+    <string name="control_inverter_state">Состояние инвертора</string>
+    <string name="control_enabled">Включен</string>
+    <string name="control_disabled">Выключен</string>
+    <string name="control_tab_settings">Настройки</string>
+    <string name="control_tab_logs">Журнал команд</string>
+    <string name="control_gen_autostart_title">⚡ Автозапуск генератора</string>
+    <string name="control_gen_charge_enabled">Заряд АКБ от генератора</string>
+    <string name="control_gen_start_voltage">Пуск по напряжению АКБ &lt;</string>
+    <string name="control_gen_start_soc">Пуск по заряду АКБ &lt;</string>
+    <string name="control_gen_charge_current">Ток заряда от генератора</string>
+    <string name="control_gen_max_run_time">Макс. время работы</string>
+    <string name="control_gen_save_settings">Сохранить уставки генератора</string>
+    <string name="control_gen_force_title">🔑 Принудительный пуск генератора</string>
+    <string name="control_gen_force_on_status">🔑 Генератор принудительно запущен (ручной режим)</string>
+    <string name="control_gen_force_off_status">Генератор работает по автозапуску</string>
+    <string name="control_gen_status_running_auto">⚡ Генератор работает по автозапуску</string>
+    <string name="control_gen_status_stopped">⚪ Генератор выключен</string>
+    <string name="control_gen_force_stop">Остановить принудительный пуск</string>
+    <string name="control_gen_force_start">Принудительно запустить генератор</string>
+    <string name="control_gen_force_dialog_title_start">Запустить генератор?</string>
+    <string name="control_gen_force_dialog_title_stop">Остановить принудительный пуск?</string>
+    <string name="control_gen_force_dialog_text_start">Вы действительно хотите принудительно запустить генератор?</string>
+    <string name="control_gen_force_dialog_text_stop">Вы действительно хотите снять принудительный пуск генератора?</string>
+    <string name="control_power_disabled_note">⚠️ Включение/выключение питания временно отключено на сервере</string>
+    <string name="control_logs_empty">История команд пуста</string>
+    <string name="control_log_applied">Применено</string>
+    <string name="control_log_unchanged">Без изменений</string>
+    <string name="control_log_failed">Ошибка</string>
+    <string name="control_log_sent">Отправлено</string>
+    <string name="control_log_setting">Настройка</string>
+    <string name="control_log_change">Изменение:</string>
+    <string name="control_log_operator">Оператор:</string>
+    <string name="control_log_error">Ошибка:</string>
+
+    <!-- Users Screen -->
+    <string name="users_title">Пользователи</string>
+    <string name="users_empty">Список пользователей пуст</string>
+    <string name="users_new_user">Новый пользователь</string>
+    <string name="users_edit_user">Редактирование</string>
+    <string name="users_delete_user">Удаление пользователя</string>
+    <string name="users_username">Имя пользователя</string>
+    <string name="users_email">Email</string>
+    <string name="users_password">Пароль</string>
+    <string name="users_new_password_optional">Новый пароль (опционально)</string>
+    <string name="users_role">Роль</string>
+    <string name="users_is_disabled">Заблокирован</string>
+    <string name="users_status_active">● Активен</string>
+    <string name="users_status_disabled">● Заблокирован</string>
+    <string name="users_created_success">Пользователь успешно создан</string>
+    <string name="users_updated_success">Данные пользователя обновлены</string>
+    <string name="users_deleted_success">Пользователь удален</string>
+
+    <!-- Menu Screen -->
+    <string name="menu_title">Меню</string>
+    <string name="menu_users">Пользователи</string>
+    <string name="menu_logout">Выйти из аккаунта</string>
+
+    <!-- Device Details Screen -->
+    <string name="device_title">Инвертор</string>
+    <string name="device_more_info">Подробнее об устройстве</string>
+    <string name="device_control">Управление инвертором</string>
+
+    <!-- Alarms Screen -->
+    <string name="alarms_title">Журнал аварий</string>
+    <string name="alarms_empty">Аварийные события отсутствуют</string>
+
+    <!-- Inverter Dashboard Screen -->
+    <string name="dashboard_loading">Загрузка...</string>
+    <string name="dashboard_title">Инвертор</string>
+    <string name="dashboard_electricity_gen">Выработка электроэнергии</string>
+    <string name="dashboard_voltage">Напряжение</string>
+    <string name="dashboard_current">Ток</string>
+    <string name="dashboard_power">Мощность</string>
+    <string name="dashboard_frequency">Частота</string>
+    <string name="dashboard_basic_info">Основная информация</string>
+    <string name="dashboard_version_info">Информация о версиях</string>
+    <string name="dashboard_state">Состояние</string>
+    <string name="dashboard_grid">Сеть</string>
+    <string name="dashboard_consumption">Потребление</string>
+    <string name="dashboard_battery">Аккумулятор (АКБ)</string>
+    <string name="dashboard_generator">Генератор</string>
+    <string name="dashboard_temperature">Температура</string>
+    <string name="dashboard_ups">Нагрузка ИБП (UPS)</string>
+    <string name="dashboard_expand">Развернуть</string>
+    <string name="dashboard_collapse">Свернуть</string>
+
+    <!-- Devices Screen -->
+    <string name="devices_title">Устройства</string>
+    <string name="devices_empty">Устройства не найдены</string>
+    <string name="devices_add_inverter">Добавить инвертор</string>
+    <string name="devices_edit_inverter">Редактировать инвертор</string>
+    <string name="devices_delete_title">Удалить инвертор?</string>
+    <string name="devices_status_online">В сети</string>
+    <string name="devices_status_offline">Не в сети</string>
+    <string name="devices_label_name">Название *</string>
+    <string name="devices_label_device_id">ID устройства (серийный номер) *</string>
+    <string name="devices_label_brand">Бренд</string>
+    <string name="devices_label_ip_address">IP-адрес *</string>
+    <string name="devices_label_port">Порт</string>
+    <string name="devices_label_slave_id">Slave ID</string>
+    <string name="devices_label_address">Адрес установки</string>
+    <string name="devices_label_latitude">Широта</string>
+    <string name="devices_label_longitude">Долгота</string>
+    <string name="devices_meteo_binding">Привязка метеостанций</string>
+    <string name="devices_meteo_search">Поиск метеостанций</string>
+    <string name="devices_meteo_empty">Метеоустройства не найдены</string>
+
+    <!-- Logout Dialog -->
+    <string name="logout_dialog_title">Выход из аккаунта</string>
+    <string name="logout_dialog_message">Вы уверены, что хотите выйти из учетной записи?</string>
+    <string name="logout_dialog_confirm">Выйти</string>
+</resources>
